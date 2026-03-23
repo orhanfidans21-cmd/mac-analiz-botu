@@ -1,0 +1,5 @@
+name: Gunluk Mac Analizi
+on:
+  schedule:
+    - cron: '0 8 * * *' # UTC zamanı (Türkiye saati ile sabah 11:00 eder)
+  workflow_dispatch: # İstediğinde manuel başlatmak için
